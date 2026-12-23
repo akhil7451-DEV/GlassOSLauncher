@@ -1,0 +1,3 @@
+-keep class com.glassos.launcher.data.AppEntry { *; }
+-keep class com.glassos.launcher.data.AppFolderModel { *; }
+-dontwarn kotlin.jvm.internal.**
