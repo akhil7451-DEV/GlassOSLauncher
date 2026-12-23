@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "com.glassos.launcher"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.glassos.launcher"
